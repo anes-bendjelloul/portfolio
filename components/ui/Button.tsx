@@ -14,13 +14,13 @@ type ButtonProps = {
 );
 
 const base =
-  "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-60";
+  "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-200 active:translate-y-0 active:shadow-none disabled:cursor-not-allowed disabled:opacity-60";
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-accent text-white shadow-soft hover:-translate-y-0.5 hover:bg-ink hover:shadow-lift",
+    "border border-ink bg-accent text-white shadow-soft hover:-translate-y-0.5 hover:bg-ink hover:shadow-outline",
   secondary:
-    "border border-ink/15 bg-surface text-ink hover:-translate-y-0.5 hover:border-ink hover:shadow-soft",
+    "border border-ink/30 bg-surface text-ink shadow-soft hover:-translate-y-0.5 hover:border-ink hover:shadow-outline",
   ghost: "text-ink hover:text-accent",
 };
 

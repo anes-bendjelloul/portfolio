@@ -30,7 +30,7 @@ export function ContactContent() {
             software and AI, I&apos;d love to hear from you.
           </p>
 
-          <ul className="mt-10 divide-y divide-line border-y border-line">
+          <ul className="mt-10 divide-y divide-ink/15 border-y border-ink/25">
             {channels.map(({ label, value, href, icon: Icon }) => (
               <li key={label}>
                 <a
@@ -39,7 +39,7 @@ export function ContactContent() {
                   rel="noopener noreferrer"
                   className="group flex items-center gap-4 py-5"
                 >
-                  <span className="inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-surface shadow-soft transition-colors group-hover:bg-accent group-hover:text-white">
+                  <span className="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-ink/20 bg-surface shadow-soft transition-all group-hover:-translate-y-0.5 group-hover:bg-accent group-hover:text-white group-hover:shadow-outline">
                     <Icon className="size-[18px]" />
                   </span>
                   <span className="min-w-0 flex-1">

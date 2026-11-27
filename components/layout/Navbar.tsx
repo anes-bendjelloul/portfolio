@@ -30,12 +30,24 @@ export function Navbar() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line/80 bg-canvas/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-ink/10 bg-surface/90 backdrop-blur-md">
       <div className="container-page grid h-[72px] grid-cols-[1fr_auto] items-center md:grid-cols-[1fr_auto_1fr]">
-        <div aria-hidden />
+        <Link
+          href="/"
+          aria-label="Anes, home"
+          className="group inline-flex w-fit items-center gap-2.5"
+        >
+          <span
+            aria-hidden
+            className="grid size-9 place-items-center rounded-full border border-ink bg-surface font-serif text-xl shadow-[2px_2px_0_var(--color-ink)] transition-transform group-hover:-translate-y-0.5"
+          >
+            A
+          </span>
+          <span className="text-sm font-bold tracking-[0.16em]">ANES</span>
+        </Link>
 
-        <nav aria-label="Main" className="hidden md:block">
-          <ul className="flex items-center gap-1 rounded-full border border-line bg-black/[0.035] p-1.5">
+        <nav aria-label="Main" className="hidden justify-self-center md:block">
+          <ul className="flex items-center gap-1 rounded-full border border-ink/15 bg-canvas/70 p-1.5">
             {navLinks.map(({ href, label }) => {
               const active = isActive(pathname, href);
               return (
@@ -50,7 +62,7 @@ export function Navbar() {
                     {active && (
                       <motion.span
                         layoutId="nav-active-pill"
-                        className="absolute inset-0 rounded-full bg-surface shadow-soft"
+                        className="absolute inset-0 rounded-full border border-ink/10 bg-surface shadow-soft"
                         transition={{ type: "spring", stiffness: 380, damping: 34 }}
                       />
                     )}
@@ -71,7 +83,7 @@ export function Navbar() {
         <button
           ref={toggleRef}
           type="button"
-          className="inline-flex size-11 items-center justify-center justify-self-end rounded-full border border-line bg-surface text-ink transition-colors hover:border-ink md:hidden"
+          className="inline-flex size-11 items-center justify-center justify-self-end rounded-full border border-ink/25 bg-surface text-ink shadow-soft transition-all hover:-translate-y-0.5 hover:border-ink hover:shadow-outline active:translate-y-0 md:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -89,7 +101,7 @@ export function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-line bg-canvas md:hidden"
+            className="overflow-hidden border-t border-ink/10 bg-surface md:hidden"
           >
             <nav aria-label="Mobile" className="container-page py-4">
               <ul className="flex flex-col">

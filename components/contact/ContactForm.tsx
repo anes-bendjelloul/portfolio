@@ -69,7 +69,7 @@ export function ContactForm() {
     <form
       onSubmit={onSubmit}
       noValidate
-      className="rounded-3xl border border-line bg-surface p-6 shadow-soft sm:p-9"
+      className="sketch-frame p-6 sm:p-9"
     >
       <div className="space-y-5">
         {fields.map(({ name, label, type = "text", autoComplete }) => (
@@ -120,7 +120,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold tracking-wide text-white shadow-soft transition-all hover:-translate-y-0.5 hover:bg-ink hover:shadow-lift sm:w-auto"
+        className="group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full border border-ink bg-accent px-6 py-3.5 text-sm font-semibold tracking-wide text-white shadow-soft transition-all hover:-translate-y-0.5 hover:bg-ink hover:shadow-outline active:translate-y-0 active:shadow-none sm:w-auto"
       >
         Send via email app
         <Send aria-hidden className="size-4 transition-transform group-hover:translate-x-0.5" />

@@ -5,7 +5,7 @@ import { SkillsExplorer } from "./SkillsExplorer";
 
 export function SkillsGrid() {
   return (
-    <div className="container-page pb-8 pt-12 lg:pt-20">
+    <div className="container-page pb-12 pt-12 lg:pb-16 lg:pt-20">
       <SectionHeading
         as="h1"
         title={

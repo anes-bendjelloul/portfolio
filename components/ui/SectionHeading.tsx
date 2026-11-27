@@ -28,7 +28,10 @@ export function SectionHeading({
       >
         {title}
       </Tag>
-      <div aria-hidden className="mt-5 h-1 w-16 rounded-full bg-accent" />
+      <div
+        aria-hidden
+        className="mt-5 h-[3px] w-14 rounded-full bg-accent shadow-[2px_2px_0_var(--color-ink)]"
+      />
       {description && (
         <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
           {description}

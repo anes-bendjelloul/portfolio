@@ -15,11 +15,11 @@ export function ScreenshotFrame({
 }: ScreenshotFrameProps) {
   return (
     <figure className={className}>
-      <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-lift">
-        <div className="flex items-center gap-2 border-b border-line bg-canvas px-4 py-3">
-          <span aria-hidden className="size-2.5 rounded-full bg-line" />
-          <span aria-hidden className="size-2.5 rounded-full bg-line" />
-          <span aria-hidden className="size-2.5 rounded-full bg-line" />
+      <div className="sketch-frame overflow-hidden">
+        <div className="flex items-center gap-2 border-b border-ink/15 bg-canvas px-4 py-3">
+          <span aria-hidden className="size-2.5 rounded-full bg-accent/30" />
+          <span aria-hidden className="size-2.5 rounded-full bg-accent/20" />
+          <span aria-hidden className="size-2.5 rounded-full bg-ink/20" />
         </div>
         <Image
           src={screenshot.src}

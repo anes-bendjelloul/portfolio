@@ -25,9 +25,9 @@ export function AboutContent() {
         <Reveal immediate className="relative mx-auto w-full max-w-sm lg:max-w-none">
           <div
             aria-hidden
-            className="absolute -right-3 top-3 h-full w-full rounded-3xl border border-accent/25"
+            className="absolute -right-3 top-3 h-full w-full rotate-2 rounded-3xl border-2 border-ink shadow-outline"
           />
-          <Portrait variant="tall" className="relative shadow-soft" />
+          <Portrait variant="tall" className="relative border border-ink shadow-lift" />
         </Reveal>
 
         <div>
@@ -68,12 +68,16 @@ export function AboutContent() {
 
       <section
         aria-label="More about me"
-        className="border-y border-line bg-surface"
+        className="border-y border-ink/15 bg-surface"
       >
         <div className="container-page grid gap-10 py-16 md:grid-cols-3 md:gap-12 lg:py-20">
           {details.map(({ title, text }, i) => (
-            <Reveal key={title} delay={i * 0.08}>
-              <p className="font-mono text-xs text-subtle">
+            <Reveal
+              key={title}
+              delay={i * 0.08}
+              className="sketch-frame sketch-frame-hover p-6"
+            >
+              <p className="font-mono text-xs text-accent">
                 {String(i + 1).padStart(2, "0")}
               </p>
               <h2 className="mt-3 text-xl font-semibold tracking-[-0.02em]">

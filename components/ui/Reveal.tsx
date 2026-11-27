@@ -10,7 +10,7 @@ type RevealProps = {
   immediate?: boolean;
 };
 
-const hidden = { opacity: 0, y: 18 };
+const hidden = { opacity: 0, y: 20 };
 const shown = { opacity: 1, y: 0 };
 
 export function Reveal({
@@ -19,7 +19,7 @@ export function Reveal({
   delay = 0,
   immediate = false,
 }: RevealProps) {
-  const transition = { duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] as const };
+  const transition = { duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] as const };
 
   if (immediate) {
     return (
@@ -39,7 +39,7 @@ export function Reveal({
       className={className}
       initial={hidden}
       whileInView={shown}
-      viewport={{ once: true, margin: "0px 0px -80px 0px" }}
+      viewport={{ once: true, amount: 0.15, margin: "0px 0px -64px 0px" }}
       transition={transition}
     >
       {children}

@@ -94,7 +94,7 @@ export function ProjectShowcase() {
 
       <section
         aria-labelledby="problem-title"
-        className="border-y border-line bg-surface"
+        className="border-y border-ink/15 bg-surface"
       >
         <div className="container-page grid gap-8 py-20 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:py-28">
           <Reveal>
@@ -130,21 +130,21 @@ export function ProjectShowcase() {
           </h2>
         </Reveal>
 
-        <ul className="mt-14 grid border-l border-t border-line sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {project.features.map(({ title, description, icon }, i) => {
             const Icon = featureIcons[icon];
             return (
               <li
                 key={title}
-                className="group border-b border-r border-line bg-surface/60 transition-colors hover:bg-surface"
+                className="group sketch-frame sketch-frame-hover"
               >
-                <Reveal delay={(i % 3) * 0.06} className="h-full p-7 lg:p-8">
+                <Reveal delay={(i % 3) * 0.06} className="h-full p-6 lg:p-7">
                   <div className="flex items-center justify-between">
                     <Icon
                       aria-hidden
-                      className="size-6 text-accent transition-transform duration-300 group-hover:-translate-y-0.5"
+                      className="size-6 text-accent transition-transform duration-300 group-hover:-translate-y-1"
                     />
-                    <span className="font-mono text-xs text-subtle">
+                    <span className="font-mono text-xs text-accent">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                   </div>

@@ -65,7 +65,7 @@ export function SkillsExplorer({ categories }: { categories: SkillCategory[] }) 
               tabIndex={selected ? 0 : -1}
               onClick={() => setActiveId(category.id)}
               onKeyDown={(e) => onKeyDown(e, i)}
-              className={`group relative flex shrink-0 items-baseline gap-4 whitespace-nowrap border-b border-line py-3 pr-6 text-left transition-colors lg:py-5 ${
+              className={`group relative flex shrink-0 items-baseline gap-4 whitespace-nowrap border-b border-ink/15 py-3 pr-6 text-left transition-colors lg:py-5 ${
                 selected ? "text-ink" : "text-subtle hover:text-ink"
               }`}
             >
@@ -128,7 +128,7 @@ export function SkillsExplorer({ categories }: { categories: SkillCategory[] }) 
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3, delay: 0.04 * i, ease: "easeOut" }}
-                  className="group flex cursor-default flex-col justify-between gap-8 rounded-2xl border border-line bg-surface p-4 transition-all duration-200 hover:-translate-y-1 hover:border-accent hover:shadow-lift sm:p-5"
+                  className="group sketch-frame sketch-frame-hover flex cursor-default flex-col justify-between gap-8 p-4 sm:p-5"
                 >
                   <span className="inline-flex h-11 min-w-11 items-center justify-center self-start rounded-xl bg-accent-soft px-3 font-mono text-sm font-semibold text-accent transition-colors duration-200 group-hover:bg-accent group-hover:text-white">
                     {skill.mark}

@@ -11,7 +11,7 @@ const socials = [
 
 export function Footer() {
   return (
-    <footer className="mt-24 border-t border-line bg-surface">
+    <footer className="mt-24 border-t border-ink/15 bg-surface">
       <div className="container-page flex flex-col gap-8 py-10 sm:flex-row sm:items-center sm:justify-between">
         <nav aria-label="Footer">
           <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
@@ -33,7 +33,7 @@ export function Footer() {
                 aria-label={label}
                 target={href.startsWith("http") ? "_blank" : undefined}
                 rel="noopener noreferrer"
-                className="inline-flex size-10 items-center justify-center rounded-full border border-line text-ink transition-all hover:-translate-y-0.5 hover:border-ink hover:shadow-soft"
+                className="inline-flex size-10 items-center justify-center rounded-full border border-ink/25 text-ink transition-all hover:-translate-y-0.5 hover:border-ink hover:shadow-outline"
               >
                 <Icon className="size-[18px]" />
               </a>
