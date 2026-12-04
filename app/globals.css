@@ -10,9 +10,18 @@
   --color-accent-soft: #e8eef4;
   --color-line: #e5e7eb;
 
+  --color-portfolio-background: #171614;
+  --color-portfolio-foreground: #faf7f3;
+  --color-portfolio-accent: #d99a70;
+
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-display: var(--font-instrument-serif), ui-serif, Georgia, serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --text-hero: clamp(3.5rem, 11vw, 10rem);
+  --text-hero--line-height: 0.9;
+  --text-hero--letter-spacing: -0.06em;
 
   --shadow-soft: 0 1px 2px rgb(17 19 24 / 0.04), 0 8px 24px rgb(17 19 24 / 0.05);
   --shadow-lift: 0 2px 4px rgb(17 19 24 / 0.05), 0 16px 40px rgb(17 19 24 / 0.08);
@@ -26,6 +35,10 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+}
+
+html.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
 }
 
 body {
@@ -81,6 +94,20 @@ body::after {
   50% {
     transform: translateY(-7px);
   }
+}
+
+.motion-marquee-track {
+  animation: motion-marquee-scroll var(--marquee-duration, 20s) linear infinite;
+}
+
+@keyframes motion-marquee-scroll {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.motion-marquee:hover .motion-marquee-track {
+  animation-play-state: paused;
 }
 
 .portrait-drift {
@@ -140,6 +167,11 @@ body::after {
 
   .portrait-drift {
     animation: none;
+  }
+
+  .motion-marquee-track {
+    animation: none;
+    transform: none;
   }
 }
 

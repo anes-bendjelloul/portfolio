@@ -1,16 +1,5 @@
-"use client";
+import { PageTransition } from "@/components/motion/PageTransition";
 
-import { motion } from "motion/react";
-
-// Keep route changes calm; MotionConfig handles reduced-motion preferences.
 export default function Template({ children }: { children: React.ReactNode }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-    >
-      {children}
-    </motion.div>
-  );
+  return <PageTransition>{children}</PageTransition>;
 }
